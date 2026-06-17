@@ -1,0 +1,47 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "mechanics",
+      "description": "Motion and forces in mechanics",
+      "imageUrl": "https://picsum.photos/seed/mechanics/800/600",
+      "imageHint": "physics mechanics"
+    },
+    {
+      "id": "optics",
+      "description": "Lenses and light reflection",
+      "imageUrl": "https://picsum.photos/seed/optics/800/600",
+      "imageHint": "optics light"
+    },
+    {
+      "id": "electricity",
+      "description": "Electrical circuits and power",
+      "imageUrl": "https://picsum.photos/seed/electricity/800/600",
+      "imageHint": "electrical circuit"
+    },
+    {
+      "id": "modern-physics",
+      "description": "Quantum and atomic physics",
+      "imageUrl": "https://picsum.photos/seed/quantum/800/600",
+      "imageHint": "quantum atom"
+    },
+    {
+      "id": "aviation",
+      "description": "Physics of flight",
+      "imageUrl": "https://picsum.photos/seed/aviation/800/600",
+      "imageHint": "aviation physics"
+    },
+    {
+      "id": "medical-tech",
+      "description": "Medical imaging physics",
+      "imageUrl": "https://picsum.photos/seed/medical/800/600",
+      "imageHint": "medical technology"
+    },
+    {
+      "id": "hero-physics",
+      "description": "Modern scientific laboratory",
+      "imageUrl": "https://picsum.photos/seed/lab/1200/800",
+      "imageHint": "modern science laboratory"
+    }
+  ]
+}
